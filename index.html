@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Order &amp; Receipt Tracker for WhatsApp Web — OrderLedger</title>
+<meta name="description" content="Order and receipt tracker for WhatsApp Web: read a chat, edit the order, print an 80mm/A4 receipt and export a CSV sales ledger. 100% local, one-time $19 Pro." />
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: #f4f7f5; color: #12211b;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 56px 22px 80px; }
+  .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 34px; text-decoration: none; color: inherit; }
+  .mark {
+    width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center;
+    background: linear-gradient(135deg, #18a876, #0a6044); color: #fff; font-weight: 800; font-size: 18px;
+  }
+  h1 { font-size: 31px; line-height: 1.22; margin: 0 0 8px; letter-spacing: -0.4px; }
+  h2 { font-size: 19px; margin: 36px 0 10px; letter-spacing: -0.2px; }
+  p, li { color: #34473e; }
+  .tagline { color: #66786f; font-size: 16px; margin: 0 0 26px; }
+  a { color: #0b6b4a; }
+  .callout { border: 1px solid #cfe3d9; background: #e9f5ef; border-radius: 14px; padding: 16px 18px; margin: 0 0 26px; }
+  .callout strong { color: #0b6b4a; }
+  table { width: 100%; border-collapse: collapse; font-size: 14.5px; margin: 10px 0 6px; }
+  th, td { text-align: left; padding: 9px 8px; border-bottom: 1px solid #e2e8e4; vertical-align: top; }
+  th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; color: #66786f; }
+  td.yes { color: #0b6b4a; font-weight: 700; }
+  td.no { color: #9aa8a1; }
+  .cards { display: grid; gap: 12px; grid-template-columns: 1fr 1fr; }
+  .card { border: 1px solid #e2e8e4; background: #fff; border-radius: 14px; padding: 16px 18px; }
+  .card h3 { margin: 0 0 6px; font-size: 15px; }
+  .card p { margin: 0; font-size: 14px; color: #5b6d64; }
+  .links { display: grid; gap: 10px; margin: 14px 0 8px; }
+  a.link { display: block; border: 1px solid #e2e8e4; background: #fff; border-radius: 12px; padding: 13px 16px; text-decoration: none; color: inherit; }
+  a.link:hover { border-color: #b9d8c9; }
+  a.link .t { display: block; font-weight: 700; }
+  a.link .d { display: block; font-size: 13.5px; color: #66786f; }
+  footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid #e2e8e4; color: #7b8b83; font-size: 13.5px; }
+  .price { font-size: 26px; font-weight: 800; color: #0b6b4a; }
+  code { background: #eef2f0; padding: 1px 5px; border-radius: 5px; font-size: 13.5px; }
+  @media (max-width: 560px) { .cards { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="brand" href="./"><span class="mark">OL</span><strong>OrderLedger</strong></a>
+
+  <h1>Turn WhatsApp orders into receipts and a ledger — without touching your chats.</h1>
+  <p class="tagline">OrderLedger is an order and receipt tracker for small shops that take orders on WhatsApp Web. It reads the chat you already have open, drafts the order, and makes an 80mm thermal or A4 receipt. Everything is processed in your browser.</p>
+
+  <div class="callout">
+    <strong>Independent tool.</strong> Not affiliated with WhatsApp or Meta. OrderLedger never sends messages, never bulk-sends, and never talks to the WhatsApp API — it only reads the page you have open.
+  </div>
+
+  <h2>What it does</h2>
+  <ul>
+    <li><strong>Draft orders from the chat.</strong> Items, quantities and prices are parsed from the open conversation (English, Portuguese, Spanish, Indonesian) and every field stays editable.</li>
+    <li><strong>Receipts that print.</strong> 80mm thermal layout, A4 layout, PNG download, browser print, or plain text for pasting back into the chat.</li>
+    <li><strong>A ledger you can open in Excel.</strong> Daily and monthly CSV export with a UTF-8 BOM, plus a per-item sales summary.</li>
+    <li><strong>Payment status.</strong> Unpaid, partly paid, paid, delivered — tracked per order.</li>
+  </ul>
+
+  <h2>Free and Pro</h2>
+  <table>
+    <thead><tr><th>Feature</th><th>Free</th><th>Pro — $19 once</th></tr></thead>
+    <tbody>
+      <tr><td>Read the open chat and parse items</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+      <tr><td>Receipt as PNG, print or text</td><td>5 per day, small footer line</td><td class="yes">Unlimited, no footer</td></tr>
+      <tr><td>Shop name, phone and custom receipt header</td><td class="no">—</td><td class="yes">Yes</td></tr>
+      <tr><td>Payment status (unpaid / partly / paid / delivered)</td><td class="no">—</td><td class="yes">Yes</td></tr>
+      <tr><td>CSV ledger and per-item summary</td><td class="no">—</td><td class="yes">Yes</td></tr>
+      <tr><td>Quick replies (payment reminder, out for delivery, thanks)</td><td class="no">—</td><td class="yes">Yes</td></tr>
+    </tbody>
+  </table>
+  <p>Pro is a <strong>one-time purchase of US$19</strong>. There is no subscription and no recurring charge. The licence key is shown on the purchase confirmation page and in the Polar customer portal — it is not sent by email.</p>
+  <p><a href="https://buy.polar.sh/polar_cl_3y6NuwMEJdSkdsCF7kwbO8mnTAXnZfolUjep41oe9mp" rel="noopener"><strong>Buy OrderLedger Pro — US$19 once →</strong></a></p>
+
+  <h2>How it works</h2>
+  <div class="cards">
+    <div class="card"><h3>1. Open a chat</h3><p>In WhatsApp Web, open the conversation with your customer.</p></div>
+    <div class="card"><h3>2. Click the icon</h3><p>OrderLedger reads the recent messages and shows the order it understood.</p></div>
+    <div class="card"><h3>3. Check and save</h3><p>Fix a name, a quantity or a price. Save the order for the day.</p></div>
+    <div class="card"><h3>4. Send the receipt</h3><p>Download the PNG or print the 80mm slip and hand it over.</p></div>
+  </div>
+
+  <h2>Privacy in one line</h2>
+  <p>Orders, receipts and settings are stored only in <code>chrome.storage.local</code> on your computer. There is no server, no account and no analytics. The only network request is the licence check you trigger yourself, and it contains only your licence key.</p>
+
+  <h2>Legal</h2>
+  <div class="links">
+    <a class="link" href="privacy-policy.html"><span class="t">Privacy policy</span><span class="d">What is stored, where, and what leaves your browser (almost nothing).</span></a>
+    <a class="link" href="terms.html"><span class="t">Terms of use</span><span class="d">Licence, acceptable use, disclaimers, and the WhatsApp/Meta notice.</span></a>
+    <a class="link" href="refund-policy.html"><span class="t">Refund policy</span><span class="d">14-day refunds, how to request one, and how Polar handles payments.</span></a>
+  </div>
+
+  <footer>
+    Order &amp; Receipt Tracker for WhatsApp Web — OrderLedger · v0.1.0 · Support: <a href="mailto:tempgong@gmail.com">tempgong@gmail.com</a><br />
+    Not affiliated with WhatsApp or Meta. WhatsApp is a trademark of Meta Platforms, Inc.
+  </footer>
+</div>
+</body>
+</html>

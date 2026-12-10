@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>OrderLedger — Privacy policy</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f4f7f5; color: #12211b; font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 48px 22px 80px; }
+  a { color: #0b6b4a; }
+  h1 { font-size: 28px; margin: 0 0 4px; letter-spacing: -0.3px; }
+  h2 { font-size: 18px; margin: 32px 0 8px; }
+  .meta { color: #66786f; font-size: 14px; margin-bottom: 28px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14.5px; margin: 8px 0; }
+  th, td { text-align: left; padding: 8px; border-bottom: 1px solid #e2e8e4; vertical-align: top; }
+  th { font-size: 12px; text-transform: uppercase; color: #66786f; letter-spacing: 0.4px; }
+  ul { padding-left: 20px; }
+  code { background: #eef2f0; padding: 1px 5px; border-radius: 5px; font-size: 13.5px; }
+  .note { border: 1px solid #cfe3d9; background: #e9f5ef; border-radius: 12px; padding: 14px 16px; }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #e2e8e4; color: #7b8b83; font-size: 13.5px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p><a href="./">← OrderLedger</a></p>
+  <h1>Privacy policy</h1>
+  <p class="meta">Effective 9 December 2026 · Version 1.0 · Applies to the OrderLedger Chrome extension and this website.</p>
+
+  <p class="note"><strong>Summary:</strong> OrderLedger runs entirely in your browser. Your orders, receipts, shop details and licence are stored on your own computer. We do not run a server that receives your data, we do not use analytics or advertising, and we do not sell or share personal information.</p>
+
+  <h2>1. Who we are</h2>
+  <p>OrderLedger is an independent software product operated by an individual developer. For any privacy question or request, write to <a href="mailto:tempgong@gmail.com">tempgong@gmail.com</a>. OrderLedger is not affiliated with, endorsed by, or connected to WhatsApp or Meta Platforms, Inc.</p>
+
+  <h2>2. What the extension reads</h2>
+  <p>When you click “Read this chat”, the extension reads the content of the WhatsApp Web page that is already open in your browser: the chat title and the most recent messages (up to 60). This is used solely to propose an order draft (item names, quantities, prices, delivery fee, payment notes) that you can edit before saving.</p>
+  <ul>
+    <li>The extension does not send, schedule, forward or automate any message.</li>
+    <li>It does not use the WhatsApp API, WhatsApp Business API, or any unofficial WhatsApp service.</li>
+    <li>It does not read other tabs, other chats, your contacts, your files or your browsing history.</li>
+  </ul>
+
+  <h2>3. What is stored, and where</h2>
+  <table>
+    <thead><tr><th>Data</th><th>Where</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr><td>Orders (customer name, items, amounts, status, note)</td><td><code>chrome.storage.local</code> on this computer</td><td>To show today’s list, the monthly ledger and to reprint receipts</td></tr>
+      <tr><td>Shop details (shop name, phone, address, receipt footer)</td><td><code>chrome.storage.local</code></td><td>To print them on receipts</td></tr>
+      <tr><td>Preferences (language, currency, paper size)</td><td><code>chrome.storage.local</code></td><td>To remember your settings</td></tr>
+      <tr><td>Licence key, status and last check time</td><td><code>chrome.storage.local</code></td><td>To keep Pro unlocked while offline</td></tr>
+      <tr><td>Free-plan counter (receipts issued per day)</td><td><code>chrome.storage.local</code></td><td>To apply the 5-per-day free limit</td></tr>
+    </tbody>
+  </table>
+  <p><code>chrome.storage.local</code> is local to your browser profile. It is not Chrome Sync, it is not uploaded to Google, and we cannot read it. You can delete all of it at any time from <em>Settings → Data → Delete all local data</em>, or by removing the extension.</p>
+
+  <h2>4. The only network request</h2>
+  <p>When you enter a licence key and press “Verify key”, the extension sends a single request to Polar’s public licence endpoint at <code>https://api.polar.sh/v1/customer-portal/license-keys/validate</code>. The body contains your licence key, the OrderLedger organisation ID and the benefit ID. The response tells the extension whether the key is active, and may include the email address associated with the purchase.</p>
+  <ul>
+    <li>No order data, chat content, customer name or shop detail is included in that request.</li>
+    <li>The request happens only when you press the button (and when a stored licence is re-checked after the offline grace period).</li>
+    <li>Polar processes that request as the payment provider. See <a href="https://polar.sh/legal/privacy" rel="noopener">Polar’s privacy policy</a>.</li>
+  </ul>
+
+  <h2>5. What we never do</h2>
+  <ul>
+    <li>No analytics, crash reporting, telemetry or advertising SDKs.</li>
+    <li>No selling, renting or sharing of personal data.</li>
+    <li>No remote code: the extension runs only the JavaScript that ships inside it.</li>
+    <li>No access to your messages beyond the chat you explicitly read, and nothing is retained from the chat beyond the order you choose to save.</li>
+  </ul>
+
+  <h2>6. Payments</h2>
+  <p>Pro is sold through Polar, which acts as merchant of record. When you buy, Polar processes your payment details and email address under its own privacy policy. We receive the order record and licence key status from Polar, not your card details.</p>
+
+  <h2>7. Children</h2>
+  <p>OrderLedger is a business tool for shop owners and is not directed at children under 16. We do not knowingly collect information from children.</p>
+
+  <h2>8. Your rights</h2>
+  <p>Because order data never leaves your device, you already control it: you can export it as CSV, and delete it from the Settings page. For data held by Polar (purchase records), contact <a href="mailto:tempgong@gmail.com">tempgong@gmail.com</a> and we will help you exercise access, correction or deletion rights, or use the Polar customer portal.</p>
+
+  <h2>9. Changes</h2>
+  <p>If this policy changes, the effective date above changes with it, and material changes will be noted on this page. Continuing to use the extension after a change means you accept the updated policy.</p>
+
+  <h2>10. Contact</h2>
+  <p>Email: <a href="mailto:tempgong@gmail.com">tempgong@gmail.com</a></p>
+
+  <footer>
+    Order &amp; Receipt Tracker for WhatsApp Web — OrderLedger · <a href="./">Home</a> · <a href="terms.html">Terms</a> · <a href="refund-policy.html">Refunds</a><br />
+    Not affiliated with WhatsApp or Meta.
+  </footer>
+</div>
+</body>
+</html>
